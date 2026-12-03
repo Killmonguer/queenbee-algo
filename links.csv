@@ -1,0 +1,17 @@
+source,target,cost,latency_ms,active
+CLOUD,SN-CASA,10,42,true
+CLOUD,CI-DAL,9,55,true
+CLOUD,CM-BAF,11,60,true
+SN-CASA,SN-ZIG,3,9,true
+SN-ZIG,SN-KOL,2,7,true
+SN-KOL,CI-MAN,8,35,true
+CI-MAN,CI-DAL,3,11,true
+CI-DAL,CI-SAS,2,8,true
+CI-SAS,CM-DSC,7,31,true
+CM-DSC,CM-BAF,3,10,true
+SN-CASA,CI-SAS,9,38,true
+CI-MAN,CM-BAF,8,33,true
+SN-KOL,CM-DSC,10,45,true
+CLOUD,SN-ZIG,12,47,true
+CLOUD,CI-MAN,12,52,true
+CLOUD,CM-DSC,13,65,true
